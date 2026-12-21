@@ -29,7 +29,7 @@
     "cpu-stat": "^2.0.1",
     "dayjs": "^1.11.13",
     "discord-player": "^7.2.0",
-    "discord-player-spotify": "1.1.9",
+    "discord-player-spotify": "1.1.10",
     "discord.js": "^14.27.0",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.3",
